@@ -512,10 +512,9 @@ _data = {
 [node name="level_4" type="Node2D"]
 script = ExtResource("1_rr1tt")
 
-[node name="GameManager" type="Node" parent="." node_paths=PackedStringArray("hearts")]
+[node name="GameManager" type="Node" parent="."]
 unique_name_in_owner = true
 script = ExtResource("1_yk4f3")
-hearts = [NodePath("CanvasLayer/Hearts/HBoxContainer/Heart"), NodePath("CanvasLayer/Hearts/HBoxContainer/Heart2"), NodePath("CanvasLayer/Hearts/HBoxContainer/Heart3")]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="GameManager"]
 
@@ -580,7 +579,7 @@ tile_map_data = PackedByteArray("AADg/xAAAAABAA8AAADg/xEAAAABAA8AAADg/xIAAAABAA8
 tile_set = SubResource("TileSet_6cvei")
 
 [node name="Player" parent="." instance=ExtResource("6_g31h8")]
-position = Vector2(8, 0)
+position = Vector2(41, -104)
 
 [node name="Camera2D" type="Camera2D" parent="Player"]
 zoom = Vector2(4, 4)
@@ -642,6 +641,27 @@ autoplay = "left_right"
 
 [node name="coin" parent="coin" instance=ExtResource("8_dmmei")]
 position = Vector2(60, -5)
+
+[node name="coin3" parent="coin" instance=ExtResource("8_dmmei")]
+position = Vector2(58, -97)
+
+[node name="coin5" parent="coin" instance=ExtResource("8_dmmei")]
+position = Vector2(65, -102)
+
+[node name="coin11" parent="coin" instance=ExtResource("8_dmmei")]
+position = Vector2(82, -94)
+
+[node name="coin12" parent="coin" instance=ExtResource("8_dmmei")]
+position = Vector2(65, -91)
+
+[node name="coin13" parent="coin" instance=ExtResource("8_dmmei")]
+position = Vector2(96, -94)
+
+[node name="coin14" parent="coin" instance=ExtResource("8_dmmei")]
+position = Vector2(66, -101)
+
+[node name="coin15" parent="coin" instance=ExtResource("8_dmmei")]
+position = Vector2(75, -106)
 
 [node name="coin2" parent="coin" instance=ExtResource("8_dmmei")]
 position = Vector2(424, 91)

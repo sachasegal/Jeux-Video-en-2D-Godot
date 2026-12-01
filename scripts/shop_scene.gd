@@ -1,9 +1,9 @@
 extends Control
 
-const FILE_BEGIN = "res://scenes/level_"
-var score = Global.score
 
-@onready var audio_stream_player: AudioStreamPlayer = $"Buttons to buy/buy_speed/AudioStreamPlayer"
+
+
+
 
 
 
@@ -41,25 +41,12 @@ func _on_buy_strength_pressed() -> void:
 		print("You don't have enough money")
 		
 	
-	
 
-
-
-
-	
-	
-	
-	
 func _ready() -> void:
 	GameManager.score_label = $CanvasLayer/CoinsLabel
 	if GameManager.score_label:
 		GameManager.score_label.text = "Coins: " + str(GameManager.score)
 	
-	
-
-
-
-
 
 
 func _on_close_pressed() -> void:

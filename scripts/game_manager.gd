@@ -15,15 +15,15 @@ var lives = 3
 func decrease_health(body):
 	if lives <= 0:
 		return
-	lives -= 1
-	print(lives)
+	lives -= 1		
 	for h in 3:
-		if(h < lives):
-			hearts[h].show()
-		else:
-			hearts[h].hide()
-		if lives > 0:
-			body.play_hurt()
+		if h < lives:
+			hearts[h].show
+		else: 
+			hearts[h].hide
+	if lives > 0:
+		body.play_hurt()
+			
 			
 	if lives <= 0:
 		lives = 3
@@ -46,15 +46,12 @@ func spend_coins(amount):
 		if score_label:
 			score_label.text = "Coins: " + str(score)
 		return true
-	return false
-	
-	if score < amount:
-		print("You don't have enough coins")
+	else: 
+		print ("You don't have enough coins")
 		return false
-	else:
-		score -= amount
-		score_label.text = "Coins: " + str(score)
-		return true
+	
+
+	
 	
 
 func attack_ennemy():

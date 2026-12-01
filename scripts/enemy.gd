@@ -5,7 +5,6 @@ extends CharacterBody2D
 
 var damage_cooldown = 0.0
 var is_player_inside = false
-var health: int = 3
 var speed = 6
 var player_chase = false
 var player = null
@@ -18,6 +17,7 @@ func enemy_hurt():
 	animated_sprite.play("enemy_hurt")
 	await animated_sprite.animation_finished
 	got_hurt = false
+
 
 
 func _physics_process(delta: float) -> void:
@@ -62,9 +62,9 @@ func _on_detection_area_body_exited(body: Node2D) -> void:
 	player_chase = false
 
 
-func _on_hurt_area_body_entered(body: Node2D) -> void:
-	if body.is_in_group("Player"):
-		pass
+
+
+
 		
 		
 

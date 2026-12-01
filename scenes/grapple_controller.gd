@@ -44,9 +44,9 @@ func handle_grapple(delta):
 		var spring_force = target_dir * spring_force_magnitude
 		
 		var velocity_dot = player.velocity.dot(target_dir)
-		var damping = -damping * velocity_dot * target_dir
+		var damping_force = -damping * velocity_dot * target_dir
 		
-		force = spring_force + damping
+		force = spring_force + damping_force
 	player.velocity += force * delta
 	update_rope()
 

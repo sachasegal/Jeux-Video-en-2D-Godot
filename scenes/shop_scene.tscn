@@ -238,14 +238,15 @@ text = "Buy (8 coins)"
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Buttons to buy/buy_strength"]
 stream = ExtResource("8_27noo")
 
-[node name="close" type="Button" parent="Buttons to buy"]
+[node name="Close" type="Button" parent="Buttons to buy"]
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
 offset_left = -298.0
 offset_bottom = 72.0
 grow_horizontal = 0
-size_flags_vertical = 3
+size_flags_horizontal = 8
+size_flags_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
@@ -260,4 +261,4 @@ text = "Close"
 [connection signal="pressed" from="Buttons to buy/buy_heart" to="." method="_on_buy_heart_pressed"]
 [connection signal="pressed" from="Buttons to buy/buy_speed" to="." method="_on_buy_speed_pressed"]
 [connection signal="pressed" from="Buttons to buy/buy_strength" to="." method="_on_buy_strength_pressed"]
-[connection signal="pressed" from="Buttons to buy/close" to="." method="_on_close_pressed"]
+[connection signal="pressed" from="Buttons to buy/Close" to="." method="_on_close_pressed"]

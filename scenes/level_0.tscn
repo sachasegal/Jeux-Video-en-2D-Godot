@@ -1,6 +1,6 @@
 [gd_scene load_steps=28 format=4 uid="uid://bdw0kypussb11"]
 
-[ext_resource type="Script" uid="uid://da0kw06vl74dg" path="res://scenes/level_0.gd" id="1_171oe"]
+[ext_resource type="Script" uid="uid://da0kw06vl74dg" path="res://scripts/level_0.gd" id="1_171oe"]
 [ext_resource type="Script" uid="uid://c2wf7106kipiq" path="res://scripts/game_manager.gd" id="1_ll25s"]
 [ext_resource type="Script" uid="uid://chc20sbp85mg1" path="res://scenes/coins_label.gd" id="2_171oe"]
 [ext_resource type="Texture2D" uid="uid://bryfrorr1mhla" path="res://assets/sprites/Item 3-1.png.png" id="2_sk60w"]
@@ -946,10 +946,9 @@ _data = {
 position = Vector2(1, -1)
 script = ExtResource("1_171oe")
 
-[node name="GameManager" type="Node" parent="." node_paths=PackedStringArray("hearts")]
+[node name="GameManager" type="Node" parent="."]
 unique_name_in_owner = true
 script = ExtResource("1_ll25s")
-hearts = [NodePath("CanvasLayer/Hearts/HBoxContainer/Heart"), NodePath("CanvasLayer/Hearts/HBoxContainer/Heart2"), NodePath("CanvasLayer/Hearts/HBoxContainer/Heart3")]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="GameManager"]
 

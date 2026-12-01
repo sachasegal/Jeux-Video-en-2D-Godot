@@ -1,6 +1,5 @@
-[gd_scene load_steps=17 format=3 uid="uid://c3rotxhvdoy2w"]
+[gd_scene load_steps=16 format=3 uid="uid://c3rotxhvdoy2w"]
 
-[ext_resource type="Script" uid="uid://72lwheshjjev" path="res://scripts/thecointest.gd" id="1_7ktmv"]
 [ext_resource type="Texture2D" uid="uid://u5yn847kety" path="res://assets/sprites/coin.png" id="1_catx8"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7ktmv"]
@@ -100,7 +99,6 @@ radius = 5.0
 
 [node name="Area2D" type="Area2D"]
 collision_mask = 2
-script = ExtResource("1_7ktmv")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_girwf")

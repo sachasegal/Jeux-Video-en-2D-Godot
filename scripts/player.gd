@@ -46,12 +46,12 @@ func _physics_process(delta: float) -> void:
 		
 		# Play animations
 		
-		if not is_hurt:
-			if is_on_floor():
-				if direction == 0:
-					animated_sprite.play("idle")
-				else:
-					animated_sprite.play("run")
+	if not is_hurt:
+		if is_on_floor():
+			if direction == 0:
+				animated_sprite.play("idle")
+			else:
+				animated_sprite.play("run")
 		
 	
 	if direction:

@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://bnecckdm2r3nm" path="res://assets/sprites/ChangeLevelDoor.png" id="5_3eqwd"]
 [ext_resource type="PackedScene" uid="uid://ba7dv5cntevay" path="res://scenes/killzone.tscn" id="6_xo623"]
 [ext_resource type="PackedScene" uid="uid://ci72av0ww2ge6" path="res://scenes/player.tscn" id="7_ejlf8"]
-[ext_resource type="PackedScene" uid="uid://b1yuwnkrpmc7l" path="res://ice_plateform.tscn" id="8_brkdw"]
+[ext_resource type="PackedScene" uid="uid://b1yuwnkrpmc7l" path="res://scenes/ice_plateform.tscn" id="8_brkdw"]
 [ext_resource type="PackedScene" uid="uid://bximjtau5vrxd" path="res://scenes/Enemy.tscn" id="9_vp58d"]
 [ext_resource type="PackedScene" uid="uid://ciiho20mm7iso" path="res://scenes/coin.tscn" id="10_3eqwd"]
 [ext_resource type="PackedScene" uid="uid://cso8036wx2qd5" path="res://scenes/texture_shop_scene.tscn" id="11_3eqwd"]
@@ -494,10 +494,9 @@ sources/0 = SubResource("TileSetAtlasSource_brkdw")
 
 [node name="level 6" type="Node2D"]
 
-[node name="GameManager" type="Node" parent="." node_paths=PackedStringArray("hearts")]
+[node name="GameManager" type="Node" parent="."]
 unique_name_in_owner = true
 script = ExtResource("1_ixf42")
-hearts = [NodePath("CanvasLayer/Hearts/HBoxContainer/Heart"), NodePath("CanvasLayer/Hearts/HBoxContainer/Heart2"), NodePath("CanvasLayer/Hearts/HBoxContainer/Heart3")]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="GameManager"]
 

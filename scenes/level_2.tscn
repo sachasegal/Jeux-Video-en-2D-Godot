@@ -1,7 +1,7 @@
 [gd_scene load_steps=18 format=4 uid="uid://2nlxl01x1spe"]
 
 [ext_resource type="Texture2D" uid="uid://c06d0lhcc00fb" path="res://assets/sprites/world_tileset.png" id="1_eqxsl"]
-[ext_resource type="Script" uid="uid://bxyvaqsln0dv8" path="res://scenes/level_2.gd" id="1_hey2k"]
+[ext_resource type="Script" uid="uid://bxyvaqsln0dv8" path="res://scripts/level_2.gd" id="1_hey2k"]
 [ext_resource type="Texture2D" uid="uid://bnecckdm2r3nm" path="res://assets/sprites/ChangeLevelDoor.png" id="2_b4j7a"]
 [ext_resource type="Script" uid="uid://dv04cbd1kodtr" path="res://scenes/coins_label2.gd" id="2_que50"]
 [ext_resource type="PackedScene" uid="uid://ci72av0ww2ge6" path="res://scenes/player.tscn" id="3_wo48x"]
